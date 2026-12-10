@@ -2,20 +2,20 @@
 
 Summary:	rsync for cloud storage
 Name:		rclone
-Version:	1.76.0
+Version:	1.76.1
 Release:	1
 License:	MIT
 Group:		Networking/Utilities
 #Source0Download: https://github.com/rclone/rclone/releases
 Source0:	https://github.com/rclone/rclone/releases/download/v%{version}/%{name}-v%{version}.tar.gz
-# Source0-md5:	3cd77b80a9658d7038e600a2fe5faa5f
+# Source0-md5:	43fb089e79400f3944a3e99d2fd34a28
 # cd rclone-v%{version}
 # go mod vendor
 # cd ..
 # mkdir rclone-v%{vendor_ver}; mv rclone-v%{version}/vendor rclone-v%{vendor_ver}
 # tar cJf rclone-vendor-%{vendor_ver}.tar.xz rclone-v%{vendor_ver}/vendor
 Source1:	%{name}-vendor-%{vendor_ver}.tar.xz
-# Source1-md5:	770d4ceec15411d7641e4a350a5b2b18
+# Source1-md5:	2c59cd657a0bd1b0120a88860b98199f
 Patch0:		webdav-modtime.patch
 URL:		https://rclone.org/
 BuildRequires:	golang >= 1.26.0
